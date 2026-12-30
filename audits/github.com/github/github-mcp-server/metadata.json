@@ -1,0 +1,58 @@
+{
+  "repository": {
+    "url": "https://github.com/github/github-mcp-server",
+    "name": "github-mcp-server",
+    "owner": "github",
+    "description": "GitHub's official MCP Server",
+    "primary_language": "Go",
+    "license": "MIT"
+  },
+  "mcp_classification": {
+    "server_type": "platform_integration_server",
+    "secondary_type": "data_access_server",
+    "data_sensitivity": "high",
+    "network_requirements": "external_api",
+    "authentication_required": true
+  },
+  "audit_history": {
+    "total_audits": 1,
+    "last_audit_date": "2026-12-30",
+    "auditors": [
+      {
+        "name": "Burak",
+        "github": "buraksakmak27-cpu",
+        "organization": "GateZero"
+      }
+    ]
+  },
+  "security_summary": {
+    "current_status": "no_reportable_issue_in_reviewed_scope",
+    "last_assessment": "2026-12-30",
+    "overall_risk": "not_rated",
+    "production_ready": null,
+    "hardening_required": null,
+    "critical_issues": 0,
+    "high_issues": 0,
+    "medium_issues": 0,
+    "low_issues": 0,
+    "positive_findings": 5
+  },
+  "key_security_considerations": [
+    "Scope of the GitHub credential given to the server",
+    "Prompt injection through untrusted repository content",
+    "Read-only mode, toolset selection and tool exclusion",
+    "Listen address when running the HTTP transport",
+    "Lockdown mode is a documented best-effort filter, not an authorization boundary"
+  ],
+  "community_notes": {
+    "maintainer_responsiveness": "not_assessed",
+    "security_contact": "opensource-security@github.com",
+    "vulnerability_disclosure": "coordinated_disclosure_by_email"
+  },
+  "references": {
+    "official_documentation": "https://github.com/github/github-mcp-server/blob/abadc771cdadacb4de16dc59dd8faf748ee82ab6/README.md",
+    "security_documentation": "https://github.com/github/github-mcp-server/blob/abadc771cdadacb4de16dc59dd8faf748ee82ab6/SECURITY.md",
+    "deployment_guides": "https://github.com/github/github-mcp-server/blob/abadc771cdadacb4de16dc59dd8faf748ee82ab6/docs/server-configuration.md"
+  },
+  "last_updated": "2026-12-30T15:08:17Z"
+}
