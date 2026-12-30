@@ -1,0 +1,66 @@
+{
+  "audit_id": "buraksakmak27-cpu-2026-12-30-001",
+  "auditor": {
+    "name": "Burak",
+    "github": "buraksakmak27-cpu",
+    "organization": "GateZero",
+    "contact": "https://github.com/buraksakmak27-cpu"
+  },
+  "target": {
+    "repo_url": "https://github.com/github/github-mcp-server",
+    "commit_hash": "abadc771cdadacb4de16dc59dd8faf748ee82ab6",
+    "version": "v2.4.2-8-gabadc771",
+    "audit_scope": ["security", "input_validation", "credential_handling", "http_transport", "tool_exposure", "command_execution", "file_access"],
+    "audit_depth": "focused"
+  },
+  "audit_metadata": {
+    "start_date": "2026-12-27T16:43:47Z",
+    "completion_date": "2026-12-30T15:08:17Z",
+    "status": "completed",
+    "audit_type": "ai_assisted_static_review",
+    "time_spent_hours": null,
+    "methodology": "Targeted source review: sink inventory, input-to-request tracing, false-positive elimination, second-pass source verification"
+  },
+  "findings_summary": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0,
+    "info": 5,
+    "total_issues": 5
+  },
+  "findings_details": {
+    "high_severity": [],
+    "medium_severity": [],
+    "low_severity": [],
+    "info_positive": [
+      "info-001-repository-identifier-validation",
+      "info-002-raw-content-path-traversal-guard",
+      "info-003-credential-host-scoping",
+      "info-004-operator-controls-as-upper-bounds",
+      "info-005-published-advisory-fixes-present"
+    ]
+  },
+  "tools_used": ["ai_assisted_code_review", "pattern_search", "data_flow_tracing", "published_advisory_review"],
+  "server_classification": {
+    "primary_type": "platform_integration_server",
+    "secondary_type": "data_access_server",
+    "data_sensitivity": "high",
+    "network_exposure": "stdio_or_http"
+  },
+  "audit_quality": {
+    "confidence_level": "high_for_documented_controls",
+    "reproducibility": "static_evidence_reproducible_from_commit",
+    "dynamic_testing": "not_performed"
+  },
+  "references": {
+    "related_audits": [],
+    "external_reports": [],
+    "vulnerability_references": ["GHSA-pjp5-fpmr-3349", "CVE-2026-48529", "GHSA-w4q6-qw23-4rg7", "CVE-2026-47427"],
+    "documentation_reviewed": [
+      "https://github.com/github/github-mcp-server/blob/abadc771cdadacb4de16dc59dd8faf748ee82ab6/README.md",
+      "https://github.com/github/github-mcp-server/blob/abadc771cdadacb4de16dc59dd8faf748ee82ab6/SECURITY.md",
+      "https://github.com/github/github-mcp-server/blob/abadc771cdadacb4de16dc59dd8faf748ee82ab6/docs/server-configuration.md"
+    ]
+  }
+}
